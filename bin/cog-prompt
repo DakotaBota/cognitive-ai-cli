@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export COGAI_DEV="${COGAI_DEV:-1}"
+export COGAI_PROMPT_NUM_GPU="${COGAI_PROMPT_NUM_GPU:-0}"
+exec node /home/jdog/cognitive-ai/scripts/cog-tools.mjs prompt "$@"
